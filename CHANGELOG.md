@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.5.0 — 2026-12-01
+
+- Kéo thả đổi thứ tự file ngay trong bảng Danh sách file: thứ tự này là thứ tự lấy bài khi ghép playlist (tự tắt Xáo trộn khi kéo)
+- Quét lại cùng thư mục (VD khi đổi "Track ≤") vẫn giữ thứ tự đã sắp
+
 ## v0.4.0 — 2026-11-26
 
 - Đổi thứ tự bài trong playlist ngay ở màn Xem trước: kéo thả bằng tay nắm ⠿ ở đầu mỗi dòng
