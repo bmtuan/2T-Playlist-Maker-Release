@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.6.0 — 2026-12-08
+
+- Tính năng mới **Cắt đoạn**: nhập các đoạn cần cắt (VD `33:20 - 33:23 | 33:30 - 33:33`, ngăn cách bằng khoảng trắng, `|`, `;` hoặc `,`), chọn cắt bỏ hoặc chỉ giữ các đoạn đó. Hợp để bỏ đoạn bị YouTube báo bản quyền
+- File cắt lưu cạnh file gốc (`- cut`), chỗ nối có fade nhẹ không bị tiếng bụp; tracklist trong file `- YouTube.txt` đi kèm tự dời mốc thời gian
+- Nút **Cắt đoạn** ngay trong tab Kết quả của mỗi playlist
+- Giao diện mới có sidebar: Tạo playlist / Cắt đoạn / Cài đặt, đánh dấu tác vụ đang chạy
+
 ## v0.5.0 — 2026-12-01
 
 - Kéo thả đổi thứ tự file ngay trong bảng Danh sách file: thứ tự này là thứ tự lấy bài khi ghép playlist (tự tắt Xáo trộn khi kéo)
