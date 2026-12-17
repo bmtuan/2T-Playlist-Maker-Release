@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.7.0 — 2026-12-17
+
+- Tùy chỉnh **prompt của AI đặt tiêu đề**: ô **Prompt** mới trong mục AI đặt tiêu đề cho sửa trực tiếp cách AI viết tiêu đề, mô tả, tags và hashtag
+- Prompt được lưu trên máy, dùng cho cả khi xuất lẫn nút **Thử tiêu đề AI**; nút **Khôi phục mặc định** để quay về prompt gốc
+
 ## v0.6.0 — 2026-12-08
 
 - Tính năng mới **Cắt đoạn**: nhập các đoạn cần cắt (VD `33:20 - 33:23 | 33:30 - 33:33`, ngăn cách bằng khoảng trắng, `|`, `;` hoặc `,`), chọn cắt bỏ hoặc chỉ giữ các đoạn đó. Hợp để bỏ đoạn bị YouTube báo bản quyền
