@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.8.0 — 2026-12-17
+
+- Tên playlist xuất ra giờ kèm **ID video của track đầu**: nếu tên file track kết thúc bằng ID (VD `Song [dQw4w9WgXcQ].mp3`, `Song-dQw4w9WgXcQ.mp3`), ID đó được gắn vào cuối tên file, VD `… - Vol 01 [dQw4w9WgXcQ].mp3`
+- Tên ở màn **Xem trước** cũng hiện sẵn ID
+
 ## v0.7.0 — 2026-12-17
 
 - Tùy chỉnh **prompt của AI đặt tiêu đề**: ô **Prompt** mới trong mục AI đặt tiêu đề cho sửa trực tiếp cách AI viết tiêu đề, mô tả, tags và hashtag
